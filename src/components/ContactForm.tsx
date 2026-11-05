@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { CONTACT_EMAIL, LOCATIONS } from "@/lib/content";
 
 const field =
@@ -64,7 +65,15 @@ export default function ContactForm() {
         </div>
         <div>
           <label htmlFor="c-phone" className={label}>Phone</label>
-          <input id="c-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} />
+          <input
+            id="c-phone"
+            name="phone"
+            type="tel"
+            maxLength={40}
+            autoComplete="tel"
+            aria-describedby="c-phone-sms"
+            className={field}
+          />
         </div>
         <div>
           <label htmlFor="c-salon" className={label}>Salon</label>
@@ -87,6 +96,19 @@ export default function ContactForm() {
         <label htmlFor="c-message" className={label}>Message</label>
         <textarea id="c-message" name="message" required rows={4} maxLength={4000} className={`${field} min-h-[7rem] flex-1 sm:min-h-[10rem]`} />
       </div>
+      {/* SMS consent disclosure: required on every form that collects a phone number
+          (Boulevard / The Campaign Registry 10DLC rules). Keep the STOP / HELP /
+          rates / frequency / privacy-link elements if you edit the wording. */}
+      <p id="c-phone-sms" className="mt-3.5 text-xs leading-relaxed text-ink-mute sm:mt-4">
+        Phone is optional. By entering your phone number, you agree to receive text
+        messages from Dramatics NYC about your request. Message &amp; data rates may apply.
+        Message frequency may vary. Reply HELP for help or STOP to opt out at any time. See
+        our{" "}
+        <Link href="/privacy" className="link-underline text-ink">
+          Privacy Policy
+        </Link>
+        .
+      </p>
       {status === "error" && (
         <p role="alert" className="mt-4 text-sm font-semibold text-coral">
           {error}

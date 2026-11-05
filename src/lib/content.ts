@@ -43,8 +43,17 @@ export const ABOUT = {
   ],
 } as const;
 
-/** Main email for the business (contact form, order notices). */
-export const CONTACT_EMAIL = "dramaticsnycs@gmail.com";
+/** Public contact email (Contact page, footer, contact-form delivery). */
+export const CONTACT_EMAIL = "safari@dramaticsnyc.com";
+
+/** Mailing address used in legal notices (the main salon). */
+export const BUSINESS_ADDRESS = "120 E. 34th St., New York, NY 10016";
+
+/** Legal pages; linked from the footer and referenced by the contact form's SMS notice. */
+export const LEGAL_LINKS = [
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms & Conditions", href: "/terms" },
+] as const;
 
 /**
  * Company-wide social profiles. Each salon also has its own Facebook page
@@ -169,9 +178,9 @@ export const LOCATIONS: Location[] = [
     tel: "+12126868430",
     hours: [
       "Mon–Sat 10:00 am – 7:00 pm",
-      "Sun 10:00 am – 6:00 pm",
+      "Sun Closed",
     ],
-    openingHours: ["Mo-Sa 10:00-19:00", "Su 10:00-18:00"],
+    openingHours: ["Mo-Sa 10:00-19:00"],
     image: IMG.salon34th,
     maps: "https://maps.google.com/?q=120+E+34th+St+New+York+NY+10016",
     bookingUrl: "https://dramatics34th.salontarget.com/",
@@ -296,7 +305,7 @@ export const FAQS: Faq[] = [
   {
     question: "What are Dramatics NYC's hours?",
     answer:
-      "Most Dramatics NYC salons are open Monday through Saturday from 9:00 am to 7:00 pm, and Sundays from 9:00 am to 6:00 pm. The 34th St. Salon opens at 10:00 am (Mon–Sat until 7:00 pm, Sun until 6:00 pm).",
+      "Most Dramatics NYC salons are open Monday through Saturday from 9:00 am to 7:00 pm, and Sundays from 9:00 am to 6:00 pm. The 34th St. Salon is open Monday through Saturday from 10:00 am to 7:00 pm and closed on Sundays.",
   },
   {
     question: "What services does Dramatics NYC offer?",

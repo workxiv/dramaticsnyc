@@ -1,7 +1,8 @@
 import BrandLogo from "./BrandLogo";
 import Reveal from "./Reveal";
 import SkylineDivider from "./SkylineDivider";
-import { BOOKING_URL, CONTACT_EMAIL, LOCATIONS, NAV_LINKS, SOCIAL } from "@/lib/content";
+import Link from "next/link";
+import { BOOKING_URL, CONTACT_EMAIL, LEGAL_LINKS, LOCATIONS, NAV_LINKS, SOCIAL } from "@/lib/content";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -110,7 +111,18 @@ export default function Footer() {
 
         <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-3 border-t border-inverse-fg/10 px-5 py-6 text-[0.7rem] uppercase tracking-[0.12em] text-inverse-fg/40 sm:flex-row sm:items-center sm:px-8 lg:px-12">
           <span>© {year} Dramatics NYC. All rights reserved.</span>
-          <span>New York City</span>
+          <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-5 gap-y-1">
+            {LEGAL_LINKS.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="link-underline inline-block py-1 hover:text-inverse-fg"
+              >
+                {l.label}
+              </Link>
+            ))}
+            <span>New York City</span>
+          </nav>
         </div>
       </div>
     </footer>

@@ -62,7 +62,8 @@ export default function ContactPage() {
                   ))}
                 </ul>
                 <p className="mt-3 text-xs text-ink-mute sm:mt-4">
-                  Open Mon to Sat 9am to 7pm, Sun 9am to 6pm.
+                  Most salons are open Mon to Sat 9am to 7pm, Sun 9am to 6pm. Hours
+                  vary by salon; see each salon page.
                 </p>
               </div>
 
