@@ -80,7 +80,10 @@ export default function Nav() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35 }}
-            className="fixed inset-0 z-[60] flex flex-col bg-paper px-6 py-6 md:hidden"
+            data-lenis-prevent
+            // scrolls when the screen is short (a phone held sideways), so the
+            // booking buttons at the bottom are always reachable
+            className="fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-paper px-6 py-6 md:hidden"
           >
             <div className="flex items-center justify-between">
               <BrandLogo className="h-6 w-auto" />

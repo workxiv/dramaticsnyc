@@ -125,6 +125,8 @@ export type Location = {
   street: string;
   cityLine: string;
   postalCode: string;
+  /** Street-address coordinates (US Census geocoder), used to sort salons by distance. */
+  geo: { lat: number; lng: number };
   phone: string;
   tel: string;
   email?: string;
@@ -174,6 +176,7 @@ export const LOCATIONS: Location[] = [
     street: "120 E. 34th St.",
     cityLine: "New York, NY 10016",
     postalCode: "10016",
+    geo: { lat: 40.74666, lng: -73.98045 },
     phone: "(212) 686-8430",
     tel: "+12126868430",
     hours: [
@@ -196,6 +199,7 @@ export const LOCATIONS: Location[] = [
     street: "1488 3rd Ave.",
     cityLine: "New York, NY 10028",
     postalCode: "10028",
+    geo: { lat: 40.77748, lng: -73.95505 },
     phone: "(212) 535-0073",
     tel: "+12125350073",
     email: "3rdave@dramaticsnyc.com",
@@ -219,6 +223,7 @@ export const LOCATIONS: Location[] = [
     street: "352 W. 57th St.",
     cityLine: "In Parc Vendome Condominiums · New York, NY 10019",
     postalCode: "10019",
+    geo: { lat: 40.76742, lng: -73.98470 },
     phone: "(212) 586-1035",
     tel: "+12125861035",
     email: "57thst@dramaticsnyc.com",
@@ -240,6 +245,7 @@ export const LOCATIONS: Location[] = [
     street: "2146 Broadway",
     cityLine: "New York, NY 10023",
     postalCode: "10023",
+    geo: { lat: 40.78131, lng: -73.98114 },
     phone: "(212) 496-6430",
     tel: "+12124966430",
     email: "info@dramaticsnyc.com",
@@ -263,6 +269,7 @@ export const LOCATIONS: Location[] = [
     street: "2468 Broadway",
     cityLine: "New York, NY 10025",
     postalCode: "10025",
+    geo: { lat: 40.79178, lng: -73.97379 },
     phone: "(212) 595-2830",
     tel: "+12125952830",
     hours: [

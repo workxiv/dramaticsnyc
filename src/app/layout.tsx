@@ -3,6 +3,7 @@ import { Anton, Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import { CartProvider } from "@/components/cart/CartProvider";
 import CartDrawer from "@/components/cart/CartDrawer";
+import BookingModal from "@/components/BookingModal";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -92,6 +93,7 @@ export default function RootLayout({
         <CartProvider>
           {children}
           <CartDrawer />
+          <BookingModal />
         </CartProvider>
       </body>
     </html>

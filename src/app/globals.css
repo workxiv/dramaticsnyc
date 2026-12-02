@@ -278,13 +278,14 @@ body {
   box-shadow: 0 8px 22px -12px rgba(163, 77, 255, 0.55);
   transition:
     transform 0.35s var(--ease-out-expo),
-    box-shadow 0.35s var(--ease-out-expo),
-    filter 0.3s ease;
+    box-shadow 0.35s var(--ease-out-expo);
 }
+/* No CSS filter on hover: a hovered (or, on iPhone, just-tapped) button with a
+   filter crashed the WebKit test browser the moment the booking popup opened
+   over it. The lift and the glow carry the hover instead. */
 .btn-flow:hover {
   transform: translateY(-2px);
-  filter: saturate(1.15) brightness(1.05);
-  box-shadow: 0 14px 28px -12px rgba(240, 67, 155, 0.55);
+  box-shadow: 0 14px 30px -12px rgba(240, 67, 155, 0.7);
 }
 
 .btn-pill-outline {
