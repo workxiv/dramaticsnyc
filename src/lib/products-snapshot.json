@@ -529,7 +529,7 @@
         "cents": 3995,
         "price": "$39.95",
         "sku": "M-JCS-32-8006",
-        "inStock": true
+        "inStock": false
       }
     ]
   },
